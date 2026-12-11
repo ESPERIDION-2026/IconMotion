@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./IconMotion-banner.svg" width="100%" alt="IconMotion">
+  <img src="./IconMotion-banner-v2.svg" width="100%" alt="IconMotion">
 </p>
 
 
