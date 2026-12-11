@@ -1,3 +1,9 @@
+<p align="center">
+  <img width="100%" src="https://github.com/user-attachments/assets/d9f39887-af97-438b-beee-b6e9c2ae01a3" alt="IconMotion">
+</p>
+
+
+
 ICONMOTION
 
 Design · Motion · Sound
